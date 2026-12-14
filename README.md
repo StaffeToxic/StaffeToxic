@@ -1,141 +1,29 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Quantum-inspired+Optimization;AI+%26+Software+Engineering+%40+UFPR;VR+for+Computing+Education" alt="Typing SVG" />
-</div>
+# Anthony Oliveira
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/anthony-oliveira-07327a250/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="http://lattes.cnpq.br/0461010539011870">
-    <img src="https://img.shields.io/badge/Lattes-004A80?style=for-the-badge&logo=curriculum&logoColor=white" alt="Lattes" />
-  </a>
-  <a href="https://alatus.ia.br">
-    <img src="https://img.shields.io/badge/Alatus-0B192C?style=for-the-badge&logo=rocket&logoColor=white" alt="Alatus" />
-  </a>
-  <img src="https://img.shields.io/badge/Paran%C3%A1%2C%20Brasil-2E7D32?style=for-the-badge&logo=google-maps&logoColor=white" alt="Paraná, Brasil" />
-</p>
+Estudante e pesquisador em **Inteligência Artificial e Engenharia de Software** na **UFPR**, campus Jandaia do Sul. Pesquiso otimização do posicionamento de conversores de energia das ondas com QPSO e modelos de aprendizado de máquina. Também sou sócio da Alatus Soluções Digitais.
 
----
+[LinkedIn](https://www.linkedin.com/in/anthony-oliveira-07327a250/) · [Currículo Lattes](http://lattes.cnpq.br/0461010539011870) · [Alatus](https://alatus.ia.br) · [English](#english)
 
-## About Me
+## Projetos
 
-I am **Anthony Oliveira** (*Anthony Emanuel Fernandes Oliveira*), an undergraduate student and researcher in **Artificial Intelligence and Software Engineering (IAES)** at the Federal University of Paraná (UFPR, Campus Jandaia do Sul, Paraná, Brazil).
+- **[b3-ir](https://github.com/StaffeToxic/b3-ir)** — Calcula o IR de ações, FIIs e ETFs da B3 no computador, com interface web local, CLI e biblioteca Python. Cada regra tem referência ao texto legal. [Baixar a versão mais recente](https://github.com/StaffeToxic/b3-ir/releases/latest).
+- **[edital-evidence](https://github.com/StaffeToxic/edital-evidence)** — Busca em editais acadêmicos da UFPR em português, com trechos de evidência e links para as páginas citadas nos PDFs oficiais.
+- **[quantum-circuit-bench](https://github.com/StaffeToxic/quantum-circuit-bench)** — Benchmark reproduzível que compara quatro níveis de otimização do Qiskit em duas topologias e verifica se os circuitos compilados preservam a operação lógica.
+- **[qpso-wec-layout](https://github.com/StaffeToxic/qpso-wec-layout)** — Otimização do posicionamento de conversores de energia das ondas com QPSO e modelos substitutos de aprendizado de máquina.
+- **[normas-cvm](https://github.com/StaffeToxic/normas-cvm)** — Projeto em desenvolvimento para reunir normas da CVM em Markdown versionado, com textos originais e consolidados.
 
-- 🔬 **Research (2025–2026):** Offshore Wave Energy Converter (WEC) farm layout optimization utilizing Quantum-behaved Particle Swarm Optimization (QPSO) coupled with machine learning surrogates (Random Forest, MLP neural networks) and consensus optimization to prevent model extrapolation.
-- 🧾 **Open Source:** Author of **[b3-ir](https://github.com/StaffeToxic/b3-ir)**, a local-first Python library, CLI and web app that computes Brazilian income tax for B3 stocks, REITs (FIIs) and ETFs, with every tax rule traced to the versioned legal text.
-- 🚀 **Industry & Product:** Partner at **Alatus Soluções Digitais** (2026, [alatus.ia.br](https://alatus.ia.br)), engineering digital solutions for clients.
-- 🥽 **Education & Virtual Reality:** Developing **MANNA**, an immersive virtual reality educational environment for Meta Quest that allows users to manipulate PC hardware components and inspect technical specifications (built with Unity 6, OpenXR, and XRI).
+Também desenvolvo o **MANNA**, um ambiente de realidade virtual para Meta Quest voltado ao ensino de hardware, com Unity 6, OpenXR e XR Interaction Toolkit.
 
----
+## Tecnologias
 
-## 🇧🇷 Sobre Mim
+- **IA e otimização** · Python, NumPy, pandas, scikit-learn e Qiskit
+- **Realidade virtual** · Unity, C# e OpenXR
+- **Web e automação** · TypeScript, Next.js, Docker e GitHub Actions
 
-Sou **Anthony Oliveira** (*Anthony Emanuel Fernandes Oliveira*), estudante de graduação e pesquisador em **Inteligência Artificial e Engenharia de Software (IAES)** na Universidade Federal do Paraná (UFPR, Campus Jandaia do Sul, Paraná, Brasil).
+## English
 
-- 🔬 **Pesquisa (2025–2026):** Otimização do posicionamento de conversores de energia das ondas (*Wave Energy Converters* - WEC) em alto-mar via QPSO acoplado a modelos substitutos de *machine learning* (Random Forest e redes neurais MLP) e otimização por consenso para mitigar extrapolação.
-- 🧾 **Software livre:** Autor do **[b3-ir](https://github.com/StaffeToxic/b3-ir)**, biblioteca, CLI e interface web em Python que calculam o IR de ações, FIIs e ETFs da B3 localmente, com cada regra fiscal ligada ao texto da lei versionado.
-- 🚀 **Indústria e Produto:** Sócio da **Alatus Soluções Digitais** (2026, [alatus.ia.br](https://alatus.ia.br)), focado no desenvolvimento de soluções de software para clientes reais.
-- 🥽 **Educação e Realidade Virtual:** Desenvolvimento do **MANNA**, um ambiente imersivo de realidade virtual para Meta Quest voltado ao ensino de hardware e manipulação interativa de componentes de computador (Unity 6, OpenXR e XRI).
+I’m an undergraduate student and researcher in **Artificial Intelligence and Software Engineering** at the **Federal University of Paraná (UFPR)** in Jandaia do Sul, Brazil. I research wave energy converter placement using QPSO and machine learning surrogate models. I’m also a partner at Alatus Soluções Digitais.
 
----
+My public projects cover evidence-backed search for UFPR academic notices, reproducible Qiskit compilation benchmarks, wave energy optimization, a local tax tool for Brazilian investors, and a versioned archive of Brazilian securities regulations. I’m also developing **MANNA**, a Meta Quest VR environment for teaching computer hardware.
 
-## 🔬 Research / Pesquisa
-
-| Project / Projeto | Focus / Foco | Stack | Status / Link |
-|---|---|---|---|
-| **QPSO WEC Layout** | Offshore wave farm spatial optimization via quantum-behaved metaheuristic & consensus surrogate models | Python, NumPy, scikit-learn, pandas | [StaffeToxic/qpso-wec-layout](https://github.com/StaffeToxic/qpso-wec-layout) |
-| **normas-cvm** | Normas da CVM em Markdown versionado, com texto original e consolidado | Python, PowerShell, Markdown | [StaffeToxic/normas-cvm](https://github.com/StaffeToxic/normas-cvm) |
-| **MANNA** | Immersive VR PC hardware education & interactive component assembly for Meta Quest | Unity 6, C#, OpenXR, XRI | *In development / Em desenvolvimento (private repo)* |
-
----
-
-## 🧾 Open Source / Software livre
-
-| Project / Projeto | Focus / Foco | Stack | Link |
-|---|---|---|---|
-| **b3-ir** | Brazilian income tax for B3 stocks, FIIs and ETFs: average cost, monthly DARF, annual return; rules traced to the law / IR da bolsa com regras ligadas à lei | Python, Decimal, pytest, mypy, GitHub Actions | [StaffeToxic/b3-ir](https://github.com/StaffeToxic/b3-ir) · [download](https://github.com/StaffeToxic/b3-ir/releases/latest) |
-
----
-
-## 📌 Featured Projects
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=StaffeToxic&repo=b3-ir&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=StaffeToxic&repo=b3-ir&theme=default">
-    <img alt="b3-ir pin" src="https://github-stats-extended.vercel.app/api/pin/?username=StaffeToxic&repo=b3-ir&theme=default">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=StaffeToxic&repo=qpso-wec-layout&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=StaffeToxic&repo=qpso-wec-layout&theme=default">
-    <img alt="qpso-wec-layout pin" src="https://github-stats-extended.vercel.app/api/pin/?username=StaffeToxic&repo=qpso-wec-layout&theme=default">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=StaffeToxic&repo=normas-cvm&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=StaffeToxic&repo=normas-cvm&theme=default">
-    <img alt="normas-cvm pin" src="https://github-stats-extended.vercel.app/api/pin/?username=StaffeToxic&repo=normas-cvm&theme=default">
-  </picture>
-</p>
-
-- **MANNA**: Virtual reality environment for Meta Quest to manipulate PC hardware components and query technical specifications (*in development / em desenvolvimento — private repository*).
-
----
-
-## 🛠️ Stack
-
-#### AI & Optimization
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white)
-
-#### VR & Systems
-![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![OpenXR](https://img.shields.io/badge/OpenXR-000000?style=flat-square&logo=khronosgroup&logoColor=white)
-
-#### Web & DevOps
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-
----
-
-## 🌐 Languages
-
-🇧🇷 **Português** (Nativo) · 🇺🇸 **English** (B2 — Michigan MET) · 🇫🇷 **Français** (B1 — lecture / reading)
-
----
-
-## 📊 GitHub
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=StaffeToxic&theme=github-dark-blue">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=StaffeToxic&theme=default">
-    <img alt="GitHub Streak Stats" src="https://streak-stats.demolab.com?user=StaffeToxic&theme=default" height="175">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=StaffeToxic&layout=compact&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=StaffeToxic&layout=compact&theme=default">
-    <img alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=StaffeToxic&layout=compact&theme=default" height="175">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StaffeToxic/StaffeToxic/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/StaffeToxic/StaffeToxic/output/github-snake.svg">
-    <img alt="GitHub Snake contribution animation" src="https://raw.githubusercontent.com/StaffeToxic/StaffeToxic/output/github-snake.svg">
-  </picture>
-</p>
-
----
-
-<p align="center">
-  Get in touch via <a href="https://www.linkedin.com/in/anthony-oliveira-07327a250/">LinkedIn</a> or <a href="http://lattes.cnpq.br/0461010539011870">Lattes</a><br>
-  © 2026 Anthony Oliveira
-</p>
+**Languages** · Portuguese (native), English (B2, Michigan MET), French (B1 reading)
