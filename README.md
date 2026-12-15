@@ -144,7 +144,7 @@ Sou **Anthony Oliveira** (*Anthony Emanuel Fernandes Oliveira*), estudante de gr
 
 ## 📊 GitHub
 
-[Contribution activity / Atividade](https://github.com/StaffeToxic#js-contribution-activity) · [Public repositories / Repositórios públicos](https://github.com/StaffeToxic?tab=repositories&type=public)
+[Contribution activity / Atividade](https://github.com/users/StaffeToxic/contributions) · [Public repositories / Repositórios públicos](https://github.com/StaffeToxic?tab=repositories&type=public)
 
 <p align="center">
   <picture>
