@@ -19,23 +19,23 @@
 
 ## About Me
 
-I am **Anthony Oliveira** (*Anthony Emanuel Fernandes Oliveira*), an undergraduate student and researcher in **Artificial Intelligence and Software Engineering (IAES)** at the Federal University of Paraná (UFPR, Campus Jandaia do Sul, Paraná, Brazil).
+I'm **Anthony Oliveira** (*Anthony Emanuel Fernandes Oliveira*), an undergraduate student and researcher in **Artificial Intelligence and Software Engineering (IAES)** at the **Federal University of Paraná (UFPR)**, Jandaia do Sul campus.
 
-- 🔬 **Research (2025–2026):** Offshore Wave Energy Converter (WEC) farm layout optimization utilizing Quantum-behaved Particle Swarm Optimization (QPSO) coupled with machine learning surrogates (Random Forest, MLP neural networks) and consensus optimization to mitigate model extrapolation.
-- 🧾 **Open Source:** Author of **[b3-ir](https://github.com/StaffeToxic/b3-ir)**, a local-first Python library, CLI and web app that computes Brazilian income tax for B3 stocks, Brazilian real estate funds (FIIs) and ETFs, with every tax rule traced to the versioned legal text.
-- 🚀 **Industry & Product:** Partner at **Alatus Soluções Digitais** (2026, [alatus.ia.br](https://alatus.ia.br)), engineering digital solutions for clients.
-- 🥽 **Education & Virtual Reality:** Developing **Manna Metaverse**, a Meta Quest hardware lab for assembling a PC and exploring basic computer architecture (Unity 6, OpenXR, and XRI).
+- 🔬 **Research:** My projects span [quantum natural language processing in Brazilian Portuguese](https://github.com/StaffeToxic/qnlp-ptbr), [tensor-network compression of Portuguese language models](https://github.com/StaffeToxic/tensor-llm-ptbr), [reproducible Qiskit compilation benchmarks](https://github.com/StaffeToxic/quantum-circuit-bench), and [wave energy converter layout optimization with QPSO](https://github.com/StaffeToxic/qpso-wec-layout).
+- 🧾 **Open source:** I develop [b3-ir](https://github.com/StaffeToxic/b3-ir), a local tool for calculating Brazilian taxes on B3 investments, and [Edital Evidence](https://github.com/StaffeToxic/edital-evidence), which searches UFPR academic notices and cites the source pages.
+- 🚀 **Software development:** I'm a partner at [Alatus Soluções Digitais](https://alatus.ia.br), where I develop software for clients.
+- 🥽 **Education and VR:** I work on **Manna Metaverse**, a Meta Quest lab where learners assemble a PC and explore basic computer architecture.
 
 ---
 
 ## 🇧🇷 Sobre Mim
 
-Sou **Anthony Oliveira** (*Anthony Emanuel Fernandes Oliveira*), estudante de graduação e pesquisador em **Inteligência Artificial e Engenharia de Software (IAES)** na Universidade Federal do Paraná (UFPR, Campus Jandaia do Sul, Paraná, Brasil).
+Sou **Anthony Oliveira** (*Anthony Emanuel Fernandes Oliveira*), estudante de graduação e pesquisador em **Inteligência Artificial e Engenharia de Software (IAES)** na **Universidade Federal do Paraná (UFPR)**, campus Jandaia do Sul.
 
-- 🔬 **Pesquisa (2025–2026):** Otimização do posicionamento de conversores de energia das ondas (*Wave Energy Converters* - WEC) em alto-mar via QPSO acoplado a modelos substitutos de *machine learning* (Random Forest e redes neurais MLP) e otimização por consenso para mitigar extrapolação.
-- 🧾 **Software livre:** Autor do **[b3-ir](https://github.com/StaffeToxic/b3-ir)**, biblioteca, CLI e interface web em Python que calculam o IR de ações, FIIs e ETFs da B3 localmente, com cada regra fiscal ligada ao texto da lei versionado.
-- 🚀 **Indústria e Produto:** Sócio da **Alatus Soluções Digitais** (2026, [alatus.ia.br](https://alatus.ia.br)), focado no desenvolvimento de soluções de software para clientes reais.
-- 🥽 **Educação e Realidade Virtual:** Desenvolvimento do **Manna Metaverse**, um laboratório virtual para Meta Quest voltado à montagem de computadores e ao ensino de arquitetura básica (Unity 6, OpenXR e XRI).
+- 🔬 **Pesquisa:** Meus projetos incluem [PLN quântico em português brasileiro](https://github.com/StaffeToxic/qnlp-ptbr), [compressão de modelos de linguagem em português com redes tensoriais](https://github.com/StaffeToxic/tensor-llm-ptbr), [benchmarks reproduzíveis de compilação com Qiskit](https://github.com/StaffeToxic/quantum-circuit-bench) e [otimização do posicionamento de conversores de energia das ondas com QPSO](https://github.com/StaffeToxic/qpso-wec-layout).
+- 🧾 **Software livre:** Desenvolvo o [b3-ir](https://github.com/StaffeToxic/b3-ir), uma ferramenta local para calcular o IR de investimentos na B3, e o [Edital Evidence](https://github.com/StaffeToxic/edital-evidence), que busca em editais acadêmicos da UFPR e cita as páginas consultadas.
+- 🚀 **Desenvolvimento de software:** Sou sócio da [Alatus Soluções Digitais](https://alatus.ia.br), onde desenvolvo software para clientes.
+- 🥽 **Educação e realidade virtual:** Trabalho no **Manna Metaverse**, um laboratório para Meta Quest onde estudantes montam um computador e exploram conceitos de arquitetura básica.
 
 ---
 
