@@ -23,33 +23,19 @@ I'm **Anthony Oliveira**, an undergraduate researcher in Artificial Intelligence
 
 ---
 
-## ⭐ b3-ir
+## 📂 Projects / Projetos
 
-**Imposto de Renda de ações, FIIs e ETFs, calculado no seu computador.** Lê notas e extratos da B3, calcula preço médio, DARF e declaração anual, e liga cada regra ao texto da lei.
-
-*Brazilian stock market taxes, computed locally, with every rule traced to the law.*
-
-[**Baixar / Download**](https://github.com/StaffeToxic/b3-ir/releases/latest) · [**Código / Code**](https://github.com/StaffeToxic/b3-ir)
-
-<a href="https://github.com/StaffeToxic/b3-ir"><img src="https://raw.githubusercontent.com/StaffeToxic/b3-ir/main/docs/img/demo.gif" alt="b3-ir: resumo do ano, apuração mensal e declaração anual" width="720"></a>
-
----
-
-## 🔬 Research / Pesquisa
-
-| Project / Projeto | What it asks / O que investiga |
+| Project / Projeto | About / Sobre |
 |---|---|
-| [**qnlp-ptbr**](https://github.com/StaffeToxic/qnlp-ptbr) | Does grammar help a quantum model tell who did what? Tested on IBM quantum processors. / A gramática ajuda um modelo quântico a saber quem fez o quê? |
-| [**qpso-wec-layout**](https://github.com/StaffeToxic/qpso-wec-layout) | Are optimized wave farm layouts really better, or is the optimizer fooling its own model? / O ganho no layout de parques de ondas é real? |
-| [**quantum-circuit-bench**](https://github.com/StaffeToxic/quantum-circuit-bench) | What do Qiskit's optimization levels cost, and do they keep the circuit correct? / Quanto custa cada nível de otimização do Qiskit? |
-| [**tensor-llm-ptbr**](https://github.com/StaffeToxic/tensor-llm-ptbr) | Can tensor networks shrink Portuguese language models? *In progress.* / Redes tensoriais encolhem LLMs em português? *Em andamento.* |
-
-## 🧾 Open data and tools / Dados e ferramentas
-
-| Project / Projeto | What it does / O que faz |
-|---|---|
+| [**b3-ir**](https://github.com/StaffeToxic/b3-ir) | Brazilian stock market taxes, computed on your own computer. / Imposto de Renda de ações, FIIs e ETFs, calculado no seu computador. |
 | [**edital-evidence**](https://github.com/StaffeToxic/edital-evidence) | Searches UFPR academic notices and cites the exact page. / Busca em editais da UFPR e cita a página. |
 | [**normas-cvm**](https://github.com/StaffeToxic/normas-cvm) | Brazilian securities rules as versioned Markdown. *Early release.* / Normas da CVM em Markdown versionado. *Versão inicial.* |
+| [**pagequake**](https://github.com/StaffeToxic/pagequake) | Finds out whether a paginated API loses or repeats records when data changes. / Descobre se uma API paginada perde ou repete registros quando os dados mudam. |
+| [**qnlp-ptbr**](https://github.com/StaffeToxic/qnlp-ptbr) | Does grammar help a quantum model tell who did what? / A gramática ajuda um modelo quântico a saber quem fez o quê? |
+| [**qpso-wec-layout**](https://github.com/StaffeToxic/qpso-wec-layout) | Are optimized wave farm layouts really better? / O ganho no layout de parques de ondas é real? |
+| [**quantum-circuit-bench**](https://github.com/StaffeToxic/quantum-circuit-bench) | What do Qiskit's optimization levels cost, and do they keep the circuit correct? / Quanto custa cada nível de otimização do Qiskit, e o circuito continua correto? |
+| [**rasura**](https://github.com/StaffeToxic/rasura) | Recovers illegible digits in Brazilian invoice keys and bank slips. / Recupera dígitos ilegíveis de chaves de NF-e e boletos. |
+| [**tensor-llm-ptbr**](https://github.com/StaffeToxic/tensor-llm-ptbr) | Can tensor networks shrink Portuguese language models? / Redes tensoriais encolhem modelos de linguagem em português? |
 
 🥽 I also work on **Manna Metaverse**, a Meta Quest lab where students assemble a PC (private repository). / Também trabalho no **Manna Metaverse**, laboratório em RV onde estudantes montam um computador (repositório privado).
 
