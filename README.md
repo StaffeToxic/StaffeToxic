@@ -1,61 +1,124 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Quantum-inspired+Optimization;AI+%26+Software+Engineering+%40+UFPR;VR+for+Computing+Education" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Quantum-inspired+Optimization;AI+%26+Software+Engineering+%40+UFPR;VR+for+Computing+Education" alt="Quantum-inspired Optimization, AI and Software Engineering at UFPR, VR for Computing Education" />
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anthony-oliveira-07327a250/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="http://lattes.cnpq.br/0461010539011870">
-    <img src="https://img.shields.io/badge/Lattes-004A80?style=for-the-badge&logo=curriculum&logoColor=white" alt="Lattes" />
-  </a>
-  <a href="https://alatus.ia.br">
-    <img src="https://img.shields.io/badge/Alatus-0B192C?style=for-the-badge&logo=rocket&logoColor=white" alt="Alatus" />
-  </a>
-  <img src="https://img.shields.io/badge/Paran%C3%A1%2C%20Brasil-2E7D32?style=for-the-badge&logo=google-maps&logoColor=white" alt="Paraná, Brasil" />
+  <a href="https://www.linkedin.com/in/anthony-oliveira-07327a250/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="http://lattes.cnpq.br/0461010539011870"><img src="https://img.shields.io/badge/Lattes-004A80?style=for-the-badge" alt="Lattes" /></a>
+  <a href="https://alatus.ia.br"><img src="https://img.shields.io/badge/Alatus-0B192C?style=for-the-badge" alt="Alatus" /></a>
 </p>
 
+## 👋 About me / Sobre mim
+
+I'm **Anthony Oliveira**, from Paraná, Brazil. I build tools for Brazilian public data and test whether new AI and quantum methods really beat the simple ones.
+
+- 🎓 Undergraduate researcher in AI and Software Engineering at the **Federal University of Paraná (UFPR)**
+- 💼 Partner at [**Alatus Soluções Digitais**](https://alatus.ia.br)
+- 🥽 Working on **Manna Metaverse**, a Meta Quest lab where students assemble a PC (private repository)
+- 🌐 Portuguese (native) · English (B2, Michigan MET) · French (B1, reading)
+
+🇧🇷 Sou **Anthony Oliveira**, do Paraná. Crio ferramentas para dados públicos brasileiros e testo se métodos novos de IA e de computação quântica superam mesmo os mais simples. Sou estudante e pesquisador na **UFPR**, em Jandaia do Sul, e sócio da [**Alatus Soluções Digitais**](https://alatus.ia.br). Também trabalho no **Manna Metaverse**, laboratório em realidade virtual onde estudantes montam um computador (repositório privado).
+
 ---
 
-I'm **Anthony Oliveira**, an undergraduate researcher in Artificial Intelligence and Software Engineering at the **Federal University of Paraná (UFPR)** and a partner at [Alatus Soluções Digitais](https://alatus.ia.br).
+## ⭐ Featured / Destaque: [b3-ir](https://github.com/StaffeToxic/b3-ir)
 
-🇧🇷 Sou estudante e pesquisador de IA e Engenharia de Software na **UFPR** em Jandaia do Sul e sócio da [Alatus Soluções Digitais](https://alatus.ia.br).
+<p align="center">
+  <a href="https://github.com/StaffeToxic/b3-ir"><img src="https://raw.githubusercontent.com/StaffeToxic/b3-ir/main/docs/img/demo.gif" alt="b3-ir: year summary, monthly calculation and annual return" width="760" /></a>
+</p>
+
+**Brazilian stock market taxes, computed on your own computer.** Reads brokerage notes and B3 statements, then works out average cost, monthly tax and the annual return. Every rule links to the text of the law, and your data never leaves your machine.
+
+🇧🇷 **Imposto de Renda de ações, FIIs e ETFs, calculado no seu computador.** Lê notas de corretagem e extratos da B3 e calcula preço médio, DARF e declaração anual. Cada regra aponta para o texto da lei, e seus dados não saem da sua máquina.
+
+[**⬇️ Download / Baixar**](https://github.com/StaffeToxic/b3-ir/releases/latest) · Windows, macOS, Linux · `Python`
 
 ---
 
-## 📂 Projects / Projetos
+## 🧰 Tools and open data / Ferramentas e dados abertos
 
-| Project / Projeto | About / Sobre |
-|---|---|
-| [**b3-ir**](https://github.com/StaffeToxic/b3-ir) | Brazilian stock market taxes, computed on your own computer. / Imposto de Renda de ações, FIIs e ETFs, calculado no seu computador. |
-| [**edital-evidence**](https://github.com/StaffeToxic/edital-evidence) | Searches UFPR academic notices and cites the exact page. / Busca em editais da UFPR e cita a página. |
-| [**normas-cvm**](https://github.com/StaffeToxic/normas-cvm) | Brazilian securities rules as versioned Markdown. *Early release.* / Normas da CVM em Markdown versionado. *Versão inicial.* |
-| [**pagequake**](https://github.com/StaffeToxic/pagequake) | Finds out whether a paginated API loses or repeats records when data changes. / Descobre se uma API paginada perde ou repete registros quando os dados mudam. |
-| [**qnlp-ptbr**](https://github.com/StaffeToxic/qnlp-ptbr) | Does grammar help a quantum model tell who did what? / A gramática ajuda um modelo quântico a saber quem fez o quê? |
-| [**qpso-wec-layout**](https://github.com/StaffeToxic/qpso-wec-layout) | Are optimized wave farm layouts really better? / O ganho no layout de parques de ondas é real? |
-| [**quantum-circuit-bench**](https://github.com/StaffeToxic/quantum-circuit-bench) | What do Qiskit's optimization levels cost, and do they keep the circuit correct? / Quanto custa cada nível de otimização do Qiskit, e o circuito continua correto? |
-| [**rasura**](https://github.com/StaffeToxic/rasura) | Recovers illegible digits in Brazilian invoice keys and bank slips. / Recupera dígitos ilegíveis de chaves de NF-e e boletos. |
-| [**tensor-llm-ptbr**](https://github.com/StaffeToxic/tensor-llm-ptbr) | Can tensor networks shrink Portuguese language models? / Redes tensoriais encolhem modelos de linguagem em português? |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/StaffeToxic/edital-evidence">edital-evidence</a> <code>Python</code></h3>
+      <a href="https://github.com/StaffeToxic/edital-evidence"><img src="https://raw.githubusercontent.com/StaffeToxic/edital-evidence/main/evaluation/demo.png" alt="Search result with a quoted passage and a link to the PDF page" width="100%" /></a>
+      <p>Searches UFPR academic notices and cites the exact PDF page. When it lacks evidence, it says so.</p>
+      <p>🇧🇷 Busca em editais da UFPR e cita a página exata do PDF. Quando falta evidência, avisa.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/StaffeToxic/rasura">rasura</a> <code>Rust</code></h3>
+      <a href="https://github.com/StaffeToxic/rasura"><img src="https://raw.githubusercontent.com/StaffeToxic/rasura/main/docs/demo.svg" alt="rasura recovering a bank slip with six illegible digits" width="100%" /></a>
+      <p>Recovers illegible digits in Brazilian invoice keys, bank slips and utility bills.</p>
+      <p>🇧🇷 Recupera dígitos ilegíveis de chaves de NF-e, boletos e contas.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/StaffeToxic/pagequake">pagequake</a> <code>Go</code></h3>
+      <a href="https://github.com/StaffeToxic/pagequake"><img src="https://raw.githubusercontent.com/StaffeToxic/pagequake/main/docs/demo.svg" alt="pagequake reporting a record that was never served" width="100%" /></a>
+      <p>Finds out whether a paginated API loses or repeats records when data changes between pages.</p>
+      <p>🇧🇷 Descobre se uma API paginada perde ou repete registros quando os dados mudam entre páginas.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/StaffeToxic/normas-cvm">normas-cvm</a> <code>Python</code></h3>
+      <p>Rules of the Brazilian securities regulator as versioned Markdown, with the source hash of each text. <em>Early release: the first resolution is published and 249 are catalogued.</em></p>
+      <p>🇧🇷 Normas da CVM em Markdown versionado, com o hash da fonte de cada texto. <em>Versão inicial: a primeira resolução está publicada e 249 estão catalogadas.</em></p>
+    </td>
+  </tr>
+</table>
 
-🥽 I also work on **Manna Metaverse**, a Meta Quest lab where students assemble a PC (private repository). / Também trabalho no **Manna Metaverse**, laboratório em RV onde estudantes montam um computador (repositório privado).
+---
+
+## 🔬 Research / Pesquisa
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/StaffeToxic/qnlp-ptbr">qnlp-ptbr</a></h3>
+      <a href="https://github.com/StaffeToxic/qnlp-ptbr"><img src="https://raw.githubusercontent.com/StaffeToxic/qnlp-ptbr/main/docs/figures/fig1_par_exemplo.svg" alt="Two Portuguese sentences with the same words and swapped roles" width="100%" /></a>
+      <p><strong>Does grammar help a quantum model tell who did what?</strong><br />Yes: without it, the model drops to near chance. With it, it ties with a classical network on the standard test. Also run on IBM quantum processors.</p>
+      <p>🇧🇷 <strong>A gramática ajuda um modelo quântico a saber quem fez o quê?</strong><br />Sim: sem ela, o modelo cai para perto do acaso. Com ela, empata com uma rede clássica no teste padrão. Também rodou em processadores quânticos da IBM.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/StaffeToxic/qpso-wec-layout">qpso-wec-layout</a></h3>
+      <a href="https://github.com/StaffeToxic/qpso-wec-layout"><img src="https://raw.githubusercontent.com/StaffeToxic/qpso-wec-layout/main/results/fronteira_credibilidade.png" alt="Predicted gain by quality of the starting wave farm layout" width="100%" /></a>
+      <p><strong>Are optimized wave farm layouts really better?</strong><br />Not over the best known one: a single model predicted +4.85%, but only +0.10% was left when two models had to agree.</p>
+      <p>🇧🇷 <strong>Layouts otimizados de parques de ondas são mesmo melhores?</strong><br />Não em relação ao melhor conhecido: um modelo previa +4,85%, mas só restou +0,10% quando dois modelos precisaram concordar.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/StaffeToxic/quantum-circuit-bench">quantum-circuit-bench</a></h3>
+      <a href="https://github.com/StaffeToxic/quantum-circuit-bench"><img src="https://raw.githubusercontent.com/StaffeToxic/quantum-circuit-bench/main/examples/sample-run/benchmark.png" alt="Benchmark medians by Qiskit optimization level" width="100%" /></a>
+      <p><strong>What do Qiskit's optimization levels cost?</strong><br />On a line of qubits, level 2 cut the median two-qubit gates from 13.5 to 5, at about twice the compile time of level 0.</p>
+      <p>🇧🇷 <strong>Quanto custa cada nível de otimização do Qiskit?</strong><br />Em qubits ligados em linha, o nível 2 reduziu a mediana de portas de dois qubits de 13,5 para 5, com cerca do dobro do tempo de compilação do nível 0.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/StaffeToxic/tensor-llm-ptbr">tensor-llm-ptbr</a></h3>
+      <a href="https://github.com/StaffeToxic/tensor-llm-ptbr"><img src="https://raw.githubusercontent.com/StaffeToxic/tensor-llm-ptbr/main/docs/figures/tucano160m-size-quality.svg" alt="Size versus quality of ten compressed variants of Tucano-160m" width="100%" /></a>
+      <p><strong>Can tensor networks shrink Portuguese language models?</strong><br />Quantization did better on Tucano-160m: int8 cut the weights 1.53× with perplexity 19.3 (original: 18.9). The best tensor network cut 1.16× and reached 57.7.</p>
+      <p>🇧🇷 <strong>Redes tensoriais encolhem modelos de linguagem em português?</strong><br />A quantização foi melhor no Tucano-160m: o int8 reduziu os pesos 1,53× com perplexidade 19,3 (original: 18,9). A melhor rede tensorial reduziu 1,16× e chegou a 57,7.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🛠️ Stack
 
-#### AI & Optimization
+**AI & Optimization**<br />
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white)
 
-#### VR & Systems
+**VR & Systems**<br />
 ![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square)
 ![OpenXR](https://img.shields.io/badge/OpenXR-000000?style=flat-square&logo=khronosgroup&logoColor=white)
 
-#### Web & DevOps
+**Web & DevOps**<br />
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -64,15 +127,7 @@ I'm **Anthony Oliveira**, an undergraduate researcher in Artificial Intelligence
 
 ---
 
-## 🌐 Languages
-
-🇧🇷 **Português** (Nativo) · 🇺🇸 **English** (B2 — Michigan MET) · 🇫🇷 **Français** (B1 — lecture / reading)
-
----
-
 ## 📊 GitHub
-
-[Contribution activity / Atividade](https://github.com/users/StaffeToxic/contributions) · [Public repositories / Repositórios públicos](https://github.com/StaffeToxic?tab=repositories&type=public)
 
 <p align="center">
   <picture>
@@ -85,19 +140,4 @@ I'm **Anthony Oliveira**, an undergraduate researcher in Artificial Intelligence
     <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=StaffeToxic&layout=compact&theme=default">
     <img alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=StaffeToxic&layout=compact&theme=default" height="175">
   </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StaffeToxic/StaffeToxic/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/StaffeToxic/StaffeToxic/output/github-snake.svg">
-    <img alt="GitHub Snake contribution animation" src="https://raw.githubusercontent.com/StaffeToxic/StaffeToxic/output/github-snake.svg">
-  </picture>
-</p>
-
----
-
-<p align="center">
-  Get in touch via <a href="https://www.linkedin.com/in/anthony-oliveira-07327a250/">LinkedIn</a> or <a href="http://lattes.cnpq.br/0461010539011870">Lattes</a><br>
-  © 2026 Anthony Oliveira
 </p>
