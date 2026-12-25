@@ -1,0 +1,111 @@
+<!doctype html>
+<!-- Source of the project covers. Each section is 1280x640; the PNGs are crops of this page at 1280 px wide. -->
+<html><head><meta charset="utf-8"><style>
+body{margin:0;width:1280px}svg{display:block}
+text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}
+.m{font-family:Consolas,"DejaVu Sans Mono",monospace}
+</style></head><body><script>
+const bg='#121C2B',panel='#1B2839',line='#3C4E66',mute='#7F90A6',ink='#E8EDF3',hi='#6CA6E0';
+const out=[],mid='text-anchor="middle"',sb='font-weight="600"';
+const T=(x,y,s,size,fill=ink,o='')=>`<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" ${o}>${s}</text>`;
+const R=(x,y,w,h,fill='none',stroke='',sw=3,o='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" ${stroke?`stroke="${stroke}" stroke-width="${sw}"`:''} ${o}/>`;
+const L=(x1,y1,x2,y2,c=line,w=3,o='')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" ${o}/>`;
+const P=(d,c=line,w=3,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" ${o}/>`;
+const C=(x,y,r,fill='none',stroke='',sw=3,o='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" ${stroke?`stroke="${stroke}" stroke-width="${sw}"`:''} ${o}/>`;
+const A=(x,y,c=hi)=>`<path d="M${x-20} ${y-13} L${x} ${y} L${x-20} ${y+13}Z" fill="${c}"/>`;
+const dash='stroke-dasharray="8 8"';
+const cover=(name,body)=>out.push(`<svg width="1280" height="640" viewBox="0 0 1280 640">${R(0,0,1280,640,bg)}${T(64,116,name,64,ink,sb)}${body}</svg>`);
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+
+// b3-ir: monthly results, with the taxed month feeding the DARF slip
+{let b=L(64,440,800,440,mute,3);
+[70,120,-60,95,-40,150,210,-85,60,130,90,175].forEach((h,i)=>{const x=72+i*61;b+=h>0?R(x,440-h,40,h,i==6?hi:line):R(x,441,40,-h,'none',line,3)});
+'JFMAMJJASOND'.split('').forEach((m,i)=>b+=T(92+i*61,574,m,30,i==6?hi:mute,mid));
+b+=P('M458 218 V190 H880',hi,4)+A(896,190);
+b+=R(904,72,312,500,panel,line)+T(1060,146,'DARF',56,ink,mid+' '+sb)+L(934,176,1186,176);
+[0,1,2].forEach(i=>b+=R(934,212+i*50,[150,110,170][i],12,line)+R(1126,212+i*50,60,12,mute));
+b+=R(934,372,252,64,'none',hi,3)+T(954,417,'§',38,hi,sb)+R(996,398,166,12,hi);
+let x=934;[5,3,8,3,3,5,11,3,5,5,3,8,3,5,3,8,5,3].forEach(w=>{b+=R(x,476,w,60,mute);x+=w+9});
+cover('b3-ir',b)}
+
+// qnlp-ptbr: grammar diagram of "Ana ajuda Bia" ending in a measurement
+{let b='';[[90,'Ana',280],[470,'ajuda',340],[910,'Bia',280]].forEach(([x,w,W],i)=>b+=R(x,200,W,112,i==1?hi:panel,i==1?hi:line)+T(x+W/2,275,w,56,i==1?bg:ink,mid+' '+sb));
+b+=P('M230 312 C230 462 530 462 530 312',mute,5)+P('M750 312 C750 462 1050 462 1050 312',mute,5)+L(640,312,640,474,hi,5);
+b+=R(572,474,136,104,panel,hi,4)+P('M598 552 A44 44 0 0 1 682 552',hi,4)+L(640,552,668,508,hi,4);
+b+=T(200,362,'n',36,mute,mid)+T(1080,362,'n',36,mute,mid)+T(662,412,'s',36,hi);
+cover('qnlp-ptbr',b)}
+
+// qpso-wec-layout: 49 buoys on a wave field, seven of them repositioned
+{let b='';for(let r=0;r<10;r++){let d=`M-40 ${196+r*44}`;for(let i=0;i<12;i++)d+=' q30 -14 60 0 t60 0';b+=P(d,'#22324A',3)}
+let k=0;for(let r=0;r<7;r++)for(let c=0;c<7;c++){const x=100+c*172+rnd()*60+(r%2)*36,y=205+r*61+rnd()*12;
+if([4,9,18,24,30,36,45].includes(k++))b+=C(x,y,11,'none',hi,3,'stroke-dasharray="5 5"')+L(x+16,y-4,x+64,y-15,hi,3)+C(x+80,y-19,12,hi);
+else b+=C(x,y,11,mute)}
+cover('qpso-wec-layout',b)}
+
+// quantum-circuit-bench: the same circuit before and after optimization
+{let b='';const circ=(y,g,x1,c)=>{[0,1,2].forEach(i=>b+=L(270,y+i*60,x1,y+i*60,line,3));g.forEach(([p,q],i)=>{const x=320+i*70,s=q>p?1:-1,Y=y+q*60;b+=L(x,y+p*60,x,Y,c,4)+C(x,y+p*60,9,c)+C(x,Y,16,bg,c,4)+L(x-16,Y,x+16,Y,c,3)+L(x,Y-16,x,Y+16,c,3)})};
+circ(220,[[0,1],[1,2],[1,0],[0,1],[2,1],[1,2],[1,0],[0,1],[1,2],[2,1],[0,1],[1,0],[1,2]],1216,mute);
+circ(450,[[0,1],[1,2],[2,1],[0,1],[1,2]],660,hi);
+b+=T(64,292,'level 0',42,mute)+T(64,522,'level 2',42,hi,sb)+L(64,396,1216,396,'#22324A',2);
+cover('quantum-circuit-bench',b)}
+
+// tensor-llm-ptbr: one weight matrix becomes a chain of three small cores
+{let b='';for(let r=0;r<10;r++)for(let c=0;c<10;c++)b+=R(64+c*40,180+r*40,36,36,mute,'',0,`opacity="${(0.15+rnd()*0.6).toFixed(2)}"`);
+b+=L(510,378,610,378,ink,4)+A(626,378,ink);
+b+=L(720,378,1160,378,hi,4);[720,940,1160].forEach(x=>{b+=L(x,286,x,470,hi,4);for(let r=0;r<3;r++)for(let c=0;c<3;c++)b+=R(x-54+c*37,324+r*37,34,34,hi,bg,2,`opacity="${1-((r+c)%3)*.12}"`)});
+b+=T(830,352,'χ',44,ink,mid)+T(1050,352,'χ',44,ink,mid);
+cover('tensor-llm-ptbr',b)}
+
+// edital-evidence: a question answered by a highlighted line on page 2
+{let b=R(828,56,360,500,bg,line)+R(800,80,360,500,panel,line);
+[126,156,186,216].forEach((y,i)=>b+=R(836,y,[200,288,270,240][i],10,line));
+b+=R(828,250,304,70,'none',hi,3)+T(980,302,'R$ 600,00',44,ink,mid+' '+sb);
+[356,386,416,446,476].forEach((y,i)=>b+=R(836,y,[288,250,280,288,160][i],10,line));
+b+=T(1132,550,'p. 2',36,hi,'text-anchor="end" '+sb);
+b+=R(64,190,560,190,panel,line)+T(98,254,'Qual é o valor de cada',42)+T(98,314,'parcela de monitoria?',42);
+b+=L(624,285,808,285,hi,4)+A(826,285);
+cover('edital-evidence',b)}
+
+// rasura: a bank slip with its illegible digit recovered
+{let b=R(64,180,1152,390,panel,line);
+'4014481606'.split('').forEach((d,i)=>b+=T(134+i*96,318,d,88,ink,`class="m" ${mid}`));
+b+=R(1050,234,116,112,hi)+T(1108,318,'9',88,bg,`class="m" ${mid} font-weight="700"`);
+b+=L(100,390,1180,390,line,3,dash);
+let x=100;while(x<1165){const w=[4,4,10][Math.floor(rnd()*3)];b+=R(x,430,w,100,mute);x+=w+[5,5,11][Math.floor(rnd()*3)]}
+cover('rasura',b)}
+
+// pagequake: record 73 is served by neither page 1 nor page 2
+{let b='';const pg=(x,n,ids)=>{b+=R(x,180,360,390,panel,line)+T(x+30,236,'page '+n,34,mute);ids.forEach((d,i)=>b+=R(x+30,264+i*96,300,78,bg,line,2)+T(x+180,319+i*96,d,46,ink,`class="m" ${mid}`))};
+pg(64,1,[76,75,74]);pg(856,2,[72,71,70]);
+b+=L(424,375,548,375,line,3,dash)+L(732,375,856,375,line,3,dash)+R(550,326,180,98,'none',hi,4,dash)+T(640,393,'73',54,hi,`class="m" ${mid} font-weight="700"`);
+cover('pagequake',b)}
+
+// normas-cvm: a rule as Markdown, tracked by a Git history line
+{const m='class="m"';let b=R(300,180,916,390,panel,line);
+b+=T(340,250,'# Resolução CVM nº 249',46,ink,m+' font-weight="700"')+T(340,334,'**Art. 1º**',40,hi,m);
+b+=R(610,316,560,12,line);[368,402].forEach((y,i)=>b+=R(340,y,[830,640][i],12,line));
+b+=T(340,488,'**Art. 2º**',40,hi,m)+R(610,470,480,12,line)+R(340,524,730,12,line);
+b+=L(130,180,130,570,line,4);[238,354,470].forEach((y,i)=>b+=L(130,y,300,y,line,3,dash)+C(130,y,18,i?bg:hi,i?mute:hi,4));
+cover('normas-cvm',b)}
+
+// Manna Metaverse: a headset wearer places a memory module on a motherboard
+{let b=R(700,170,500,410,panel,line);
+b+=R(850,250,140,140,'none',mute,3)+R(880,280,80,80,line);
+for(let i=0;i<7;i++)b+=L(862+i*19,238,862+i*19,250,mute,3)+L(862+i*19,390,862+i*19,402,mute,3);
+[1050,1086,1150].forEach(x=>b+=R(x,220,18,220,bg,mute,3));
+b+=R(1122,220,18,220,hi);
+b+=R(740,470,330,22,bg,mute,3)+R(740,520,220,22,bg,mute,3)+R(724,196,60,150,bg,mute,3)+C(1140,520,24,'none',mute,3);
+b+=P('M150 300 Q150 262 188 262 H452 Q490 262 490 300 V400 Q490 438 452 438 H388 Q366 438 354 418 L342 398 Q320 376 298 398 L286 418 Q274 438 252 438 H188 Q150 438 150 400Z',ink,5);
+b+=P('M150 322 H96 V378 H150',mute,5)+P('M490 322 H544 V378 H490',mute,5)+C(248,340,30,'none',mute,4)+C(392,340,30,'none',mute,4);
+b+=P('M560 350 H620 V140 H1131 V196',hi,4,dash)+`<path d="M1118 192 L1131 212 L1144 192Z" fill="${hi}"/>`;
+cover('Manna Metaverse',b)}
+
+// MonnaIA: portfolio return against a benchmark, beside the allocation
+{let b=R(64,180,740,390,panel,line);[260,340,420,500].forEach(y=>b+=L(94,y,774,y,'#2A3A50',2));
+b+=P('M94 500 L162 470 L230 484 L298 430 L366 442 L434 380 L502 396 L570 330 L638 342 L706 270 L774 236',hi,6,'stroke-linejoin="round"');
+b+=P('M94 500 L230 482 L366 462 L502 438 L638 412 L774 384',mute,4,dash)+C(774,236,9,hi);
+b+=R(840,180,376,390,panel,line);const r=112,cir=2*Math.PI*r;let o=0;
+[[.42,hi],[.26,mute],[.2,line],[.12,ink]].forEach(([f,c])=>{b+=`<circle cx="1028" cy="375" r="${r}" fill="none" stroke="${c}" stroke-width="46" stroke-dasharray="${f*cir-5} ${cir}" stroke-dashoffset="${-o*cir}" transform="rotate(-90 1028 375)"/>`;o+=f});
+cover('MonnaIA',b)}
+document.body.innerHTML=out.join('');
+</script></body></html>
