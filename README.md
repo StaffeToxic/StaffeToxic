@@ -117,7 +117,7 @@ I'm **Anthony Oliveira**, from Paraná, Brazil. I build tools for Brazilian publ
   <tr>
     <td width="50%" valign="top">
       <h3>Manna Metaverse <code>C#</code> <code>Unity</code></h3>
-      <img src="assets/covers/manna-metaverse.png" alt="In-headset view of the information card for a CPU cooler" width="100%" />
+      <img src="assets/covers/manna-metaverse.png" alt="In-headset view of the workbench, with the assembled PC, the part trays and the step monitor" width="100%" />
       <p>A Meta Quest lab for people who have never opened a computer. Students examine nine parts, assemble the PC and turn it on. Built by Manna Team and UFPR Jandaia do Sul.</p>
       <p>🇧🇷 Laboratório em realidade virtual para quem nunca abriu um computador. O estudante examina nove peças, monta o PC e liga a máquina. Feito pelo Manna Team e pela UFPR Jandaia do Sul.</p>
     </td>
