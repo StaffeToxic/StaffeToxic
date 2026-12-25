@@ -24,7 +24,7 @@ I'm **Anthony Oliveira**, from Paraná, Brazil. I build tools for Brazilian publ
 ## ⭐ Featured / Destaque: [b3-ir](https://github.com/StaffeToxic/b3-ir)
 
 <p align="center">
-  <a href="https://github.com/StaffeToxic/b3-ir"><img src="assets/covers/b3-ir.png" alt="Monthly results, with the taxed month leading to a DARF slip" width="760" /></a>
+  <a href="https://github.com/StaffeToxic/b3-ir"><img src="assets/covers/b3-ir.png" alt="b3-ir screen with the tax summary for 2026" width="760" /></a>
 </p>
 
 **Brazilian stock market taxes, computed on your own computer.** Reads brokerage notes and B3 statements, then works out average cost, monthly tax and the annual return. Every rule links to the text of the law, and your data never leaves your machine.
@@ -47,13 +47,13 @@ I'm **Anthony Oliveira**, from Paraná, Brazil. I build tools for Brazilian publ
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/StaffeToxic/qnlp-ptbr">qnlp-ptbr</a></h3>
-      <a href="https://github.com/StaffeToxic/qnlp-ptbr"><img src="assets/covers/qnlp-ptbr.png" alt="The sentence Ana ajuda Bia wired as a grammar diagram that ends in a measurement" width="100%" /></a>
+      <a href="https://github.com/StaffeToxic/qnlp-ptbr"><img src="assets/covers/qnlp-ptbr.png" alt="Grammar diagram of Ana ajuda Bia and the compiled three-qubit circuit" width="100%" /></a>
       <p><strong>Does grammar help a quantum model tell who did what?</strong><br />Yes: without it, the model drops to near chance. With it, it ties with a classical network on the standard test. Also run on IBM quantum processors.</p>
       <p>🇧🇷 <strong>A gramática ajuda um modelo quântico a saber quem fez o quê?</strong><br />Sim: sem ela, o modelo cai para perto do acaso. Com ela, empata com uma rede clássica no teste padrão. Também rodou em processadores quânticos da IBM.</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/StaffeToxic/qpso-wec-layout">qpso-wec-layout</a></h3>
-      <a href="https://github.com/StaffeToxic/qpso-wec-layout"><img src="assets/covers/qpso-wec-layout.png" alt="Buoys being moved across a wave field" width="100%" /></a>
+      <a href="https://github.com/StaffeToxic/qpso-wec-layout"><img src="assets/covers/qpso-wec-layout.png" alt="Predicted gain by quality of the starting layout, for one model, the cross-check and the consensus" width="100%" /></a>
       <p><strong>Are optimized wave farm layouts really better?</strong><br />Not over the best known one: a single model predicted +4.85%, but only +0.10% was left when two models had to agree.</p>
       <p>🇧🇷 <strong>Layouts otimizados de parques de ondas são mesmo melhores?</strong><br />Não em relação ao melhor conhecido: um modelo previa +4,85%, mas só restou +0,10% quando dois modelos precisaram concordar.</p>
     </td>
@@ -61,13 +61,13 @@ I'm **Anthony Oliveira**, from Paraná, Brazil. I build tools for Brazilian publ
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/StaffeToxic/quantum-circuit-bench">quantum-circuit-bench</a></h3>
-      <a href="https://github.com/StaffeToxic/quantum-circuit-bench"><img src="assets/covers/quantum-circuit-bench.png" alt="The same circuit at optimization levels 0 and 2, with fewer gates at level 2" width="100%" /></a>
+      <a href="https://github.com/StaffeToxic/quantum-circuit-bench"><img src="assets/covers/quantum-circuit-bench.png" alt="Circuit depth, two-qubit gates and compilation time by Qiskit optimization level" width="100%" /></a>
       <p><strong>What do Qiskit's optimization levels cost?</strong><br />On a line of qubits, level 2 cut the median two-qubit gates from 13.5 to 5, at about twice the compile time of level 0.</p>
       <p>🇧🇷 <strong>Quanto custa cada nível de otimização do Qiskit?</strong><br />Em qubits ligados em linha, o nível 2 reduziu a mediana de portas de dois qubits de 13,5 para 5, com cerca do dobro do tempo de compilação do nível 0.</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/StaffeToxic/tensor-llm-ptbr">tensor-llm-ptbr</a></h3>
-      <a href="https://github.com/StaffeToxic/tensor-llm-ptbr"><img src="assets/covers/tensor-llm-ptbr.png" alt="A weight matrix split into a chain of three small cores" width="100%" /></a>
+      <a href="https://github.com/StaffeToxic/tensor-llm-ptbr"><img src="assets/covers/tensor-llm-ptbr.png" alt="Size versus quality of ten variants of Tucano-160m" width="100%" /></a>
       <p><strong>Can tensor networks shrink Portuguese language models?</strong><br />Quantization did better on Tucano-160m: int8 cut the weights 1.53× with perplexity 19.3 (original: 18.9). The best tensor network cut 1.16× and reached 57.7.</p>
       <p>🇧🇷 <strong>Redes tensoriais encolhem modelos de linguagem em português?</strong><br />A quantização foi melhor no Tucano-160m: o int8 reduziu os pesos 1,53× com perplexidade 19,3 (original: 18,9). A melhor rede tensorial reduziu 1,16× e chegou a 57,7.</p>
     </td>
@@ -82,13 +82,13 @@ I'm **Anthony Oliveira**, from Paraná, Brazil. I build tools for Brazilian publ
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/StaffeToxic/edital-evidence">edital-evidence</a> <code>Python</code></h3>
-      <a href="https://github.com/StaffeToxic/edital-evidence"><img src="assets/covers/edital-evidence.png" alt="A question answered by a highlighted value on page 2 of a notice" width="100%" /></a>
+      <a href="https://github.com/StaffeToxic/edital-evidence"><img src="assets/covers/edital-evidence.png" alt="Search screen with a question and the passage found" width="100%" /></a>
       <p>Searches UFPR academic notices and cites the exact PDF page. When it lacks evidence, it says so.</p>
       <p>🇧🇷 Busca em editais da UFPR e cita a página exata do PDF. Quando falta evidência, avisa.</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/StaffeToxic/rasura">rasura</a> <code>Rust</code></h3>
-      <a href="https://github.com/StaffeToxic/rasura"><img src="assets/covers/rasura.png" alt="A torn bank slip with its last digit recovered" width="100%" /></a>
+      <a href="https://github.com/StaffeToxic/rasura"><img src="assets/covers/rasura.png" alt="Terminal output of rasura recovering a bank slip" width="100%" /></a>
       <p>Recovers illegible digits in Brazilian invoice keys, bank slips and utility bills.</p>
       <p>🇧🇷 Recupera dígitos ilegíveis de chaves de NF-e, boletos e contas.</p>
     </td>
@@ -96,13 +96,13 @@ I'm **Anthony Oliveira**, from Paraná, Brazil. I build tools for Brazilian publ
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/StaffeToxic/pagequake">pagequake</a> <code>Go</code></h3>
-      <a href="https://github.com/StaffeToxic/pagequake"><img src="assets/covers/pagequake.png" alt="Record 73 falling between page 1 and page 2" width="100%" /></a>
+      <a href="https://github.com/StaffeToxic/pagequake"><img src="assets/covers/pagequake.png" alt="Terminal output of pagequake reporting that record 73 was lost" width="100%" /></a>
       <p>Finds out whether a paginated API loses or repeats records when data changes between pages.</p>
       <p>🇧🇷 Descobre se uma API paginada perde ou repete registros quando os dados mudam entre páginas.</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/StaffeToxic/normas-cvm">normas-cvm</a> <code>Python</code></h3>
-      <a href="https://github.com/StaffeToxic/normas-cvm"><img src="assets/covers/normas-cvm.png" alt="A CVM resolution as Markdown beside a Git history line" width="100%" /></a>
+      <a href="https://github.com/StaffeToxic/normas-cvm"><img src="assets/covers/normas-cvm.png" alt="CVM Resolution 249 published as Markdown on GitHub" width="100%" /></a>
       <p>Rules of the Brazilian securities regulator as versioned Markdown, with the source hash of each text. <em>Early release: the first resolution is published and 249 are catalogued.</em></p>
       <p>🇧🇷 Normas da CVM em Markdown versionado, com o hash da fonte de cada texto. <em>Versão inicial: a primeira resolução está publicada e 249 estão catalogadas.</em></p>
     </td>
@@ -117,13 +117,13 @@ I'm **Anthony Oliveira**, from Paraná, Brazil. I build tools for Brazilian publ
   <tr>
     <td width="50%" valign="top">
       <h3>Manna Metaverse <code>C#</code> <code>Unity</code></h3>
-      <img src="assets/covers/manna-metaverse.png" alt="A headset pointing to a memory module on a motherboard" width="100%" />
+      <img src="assets/covers/manna-metaverse.png" alt="In-headset view of the information card for a CPU cooler" width="100%" />
       <p>A Meta Quest lab for people who have never opened a computer. Students examine nine parts, assemble the PC and turn it on. Built by Manna Team and UFPR Jandaia do Sul.</p>
       <p>🇧🇷 Laboratório em realidade virtual para quem nunca abriu um computador. O estudante examina nove peças, monta o PC e liga a máquina. Feito pelo Manna Team e pela UFPR Jandaia do Sul.</p>
     </td>
     <td width="50%" valign="top">
       <h3>MonnaIA <code>TypeScript</code> <code>Next.js</code></h3>
-      <img src="assets/covers/monnaia.png" alt="Portfolio return against a benchmark, beside the asset allocation" width="100%" />
+      <img src="assets/covers/monnaia.png" alt="MonnaIA returns screen, using a fictitious portfolio" width="100%" />
       <p>A web portfolio tracker for the Brazilian stock exchange. It imports official B3 statements and works out net worth, returns, dividends and risk.</p>
       <p>🇧🇷 Carteira de investimentos da B3 na web. Importa os extratos oficiais e calcula patrimônio, rentabilidade, proventos e risco.</p>
     </td>
