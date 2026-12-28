@@ -24,19 +24,19 @@ I'm **Anthony Oliveira**, from Paraná, Brazil. I build tools for Brazilian publ
 ## ⭐ Featured / Destaque: [b3-ir](https://github.com/StaffeToxic/b3-ir)
 
 <p align="center">
-  <a href="https://github.com/StaffeToxic/b3-ir"><img src="assets/covers/b3-ir.png" alt="b3-ir screen with the tax summary for 2026" width="760" /></a>
+  <a href="https://github.com/StaffeToxic/b3-ir"><img src="assets/covers/b3-ir.png" alt="b3-ir: tax summary for 2026, with monthly results, the exemption limit, losses and dividends" width="760" /></a>
 </p>
 
-**Brazilian stock market taxes, computed on your own computer.** Reads brokerage notes and B3 statements, then works out average cost, monthly tax and the annual return. Every rule links to the text of the law, and your data never leaves your machine.
+**Brazilian investment taxes, computed in your browser.** Open your brokerage notes and B3 statements to see each monthly tax slip and where every amount goes in the annual return. Covers stocks, REITs (FIIs), ETFs, options, mini-futures, crypto and investments abroad. Every rule cites its legal source, and your files are never uploaded.
 
-🇧🇷 **Imposto de Renda de ações, FIIs e ETFs, calculado no seu computador.** Lê notas de corretagem e extratos da B3 e calcula preço médio, DARF e declaração anual. Cada regra aponta para o texto da lei, e seus dados não saem da sua máquina.
+🇧🇷 **Imposto de Renda dos seus investimentos, calculado no navegador.** Abra as notas de corretagem e os extratos da B3 e veja o DARF de cada mês e onde informar cada valor na declaração. Cobre ações, FIIs, ETFs, opções, mini-índice, mini-dólar, criptoativos e investimentos no exterior. Cada regra cita a fonte legal, e seus arquivos não são enviados.
 
-[**⬇️ Download / Baixar**](https://github.com/StaffeToxic/b3-ir/releases/latest) · Windows, macOS, Linux · `Python`
+[**🌐 Open in the browser / Abrir no navegador**](https://staffetoxic.github.io/b3-ir/) · [⬇️ Download / Baixar](https://github.com/StaffeToxic/b3-ir/releases/latest) (Windows, macOS, Linux) · `Python`
 
 <details>
 <summary>▶️ See it running / Ver em uso</summary>
 <br />
-<p align="center"><img src="https://raw.githubusercontent.com/StaffeToxic/b3-ir/main/docs/img/demo.gif" alt="b3-ir: year summary, monthly calculation and annual return" width="760" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/StaffeToxic/b3-ir/main/docs/img/demo.gif" alt="b3-ir: year summary, tax slips, checks, annual return, crypto, investments abroad and sale simulation" width="760" /></p>
 </details>
 
 ---
@@ -103,8 +103,8 @@ I'm **Anthony Oliveira**, from Paraná, Brazil. I build tools for Brazilian publ
     <td width="50%" valign="top">
       <h3><a href="https://github.com/StaffeToxic/normas-cvm">normas-cvm</a> <code>Python</code></h3>
       <a href="https://github.com/StaffeToxic/normas-cvm"><img src="assets/covers/normas-cvm.png" alt="CVM Resolution 249 published as Markdown on GitHub" width="100%" /></a>
-      <p>Rules of the Brazilian securities regulator as versioned Markdown, with the source hash of each text. <em>Early release: the first resolution is published and 249 are catalogued.</em></p>
-      <p>🇧🇷 Normas da CVM em Markdown versionado, com o hash da fonte de cada texto. <em>Versão inicial: a primeira resolução está publicada e 249 estão catalogadas.</em></p>
+      <p>Rules of the Brazilian securities regulator as versioned Markdown, with the source hash of each text. More than 2,200 acts published, including resolutions, instructions and opinions.</p>
+      <p>🇧🇷 Normas da CVM em Markdown versionado, com o hash da fonte de cada texto. Mais de 2.200 atos publicados, entre resoluções, instruções e pareceres.</p>
     </td>
   </tr>
 </table>
