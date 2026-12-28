@@ -53,7 +53,7 @@ I'm **Anthony Oliveira**, from Paraná, Brazil. I build tools for Brazilian publ
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/StaffeToxic/qpso-wec-layout">qpso-wec-layout</a></h3>
-      <a href="https://github.com/StaffeToxic/qpso-wec-layout"><img src="assets/covers/qpso-wec-layout.png" alt="Predicted gain by quality of the starting layout, for one model, the cross-check and the consensus" width="100%" /></a>
+      <a href="https://github.com/StaffeToxic/qpso-wec-layout"><img src="assets/covers/qpso-wec-layout.png" alt="Two maps of 49 wave energy buoys near Sydney: the starting positions and the ones proposed by QPSO" width="100%" /></a>
       <p><strong>Are optimized wave farm layouts really better?</strong><br />Not over the best known one: a single model predicted +4.85%, but only +0.10% was left when two models had to agree.</p>
       <p>🇧🇷 <strong>Layouts otimizados de parques de ondas são mesmo melhores?</strong><br />Não em relação ao melhor conhecido: um modelo previa +4,85%, mas só restou +0,10% quando dois modelos precisaram concordar.</p>
     </td>
