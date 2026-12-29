@@ -33,6 +33,8 @@ I'm **Anthony Oliveira**, from Paraná, Brazil. I build tools for Brazilian publ
 
 [**🌐 Open in the browser / Abrir no navegador**](https://staffetoxic.github.io/b3-ir/) · [⬇️ Download / Baixar](https://github.com/StaffeToxic/b3-ir/releases/latest) (Windows, macOS, Linux) · `Python`
 
+Listed in / Listado no [opensource-br](https://github.com/backend-br/opensource-br), a list of Brazilian open source projects / uma lista de projetos brasileiros de código aberto.
+
 <details>
 <summary>▶️ See it running / Ver em uso</summary>
 <br />
